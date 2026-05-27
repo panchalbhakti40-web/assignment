@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registration Form</title>
+    
+</head>
+
+<body>
+    <h1 style="color: rgb(23, 23, 130); margin-top: 30px; margin-bottom: 20px; margin-left: 400px; margin-right: 20px;">Student
+        Registration Form</h1>
+    <form>
+        <label for="full name" style="margin-left: 300px;">Name:</label><br>
+        <input type="text" style="margin-left: 300px; width: 500px;" id="full name" name="full name"><br><br>
+        <label for="email" style="margin-left: 300px;">Email:</label><br>
+        <input type="email" style="margin-left: 300px; width: 500px;" id="email" name="email"><br><br>
+        <label for="password" style="margin-left: 300px;">Password:</label><br>
+        <input type="password" style="margin-left: 300px; width: 500px;" id="password" name="password"><br><br>
+        <label for="phone number" style="margin-left: 300px;">Phone Number:</label><br>
+        <input type="text" style="margin-left: 300px; width: 500px;" id="phone number" name="phone number"><br><br>
+        <label for="date of birth" style="margin-left: 300px;">Date of Birth:</label><br>
+        <input type="date" style="margin-left: 300px; width: 500px;" id="date of birth" name="date of birth"><br><br>
+        <label for="course" style="margin-left: 300px;">Course:</label><br>
+        <select id="course" style="margin-left: 300px; width: 500px;" name="course">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+        </select><br><br>
+        <label for="gender" style="margin-left: 300px;">Gender:</label>
+        <input type="radio" id="gender" name="gender" value="male">
+        <label for="gender">Male</label>
+        <input type="radio" id="gender" name="gender" value="female">
+        <label for="gender">Female</label><br><br>
+        <label for="address" style="margin-left: 300px;">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="50" style="margin-left: 300px; width: 500px;"></textarea><br><br>
+        <input type="submit" value="Register" style="background-color: rgb(23, 23, 130); color: white; margin-left: 300px;">
+    </form><br><br>
+    <table border="1" style="margin-left: 300px; width: 500px;">
+        <h2 style="color: rgb(23, 23, 130);margin-top: 80px; margin-bottom: 20px; margin-left: 450px; margin-right: 20px;">Student Data Table</h2>
+        <tr style="background-color: rgb(23, 23, 130); color: white; width: 500px;">
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Rahul</td>
+            <td>HTML</td>
+            <td>Mumbai</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Sneha</td>
+            <td>CSS</td>
+            <td>Pune</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Amit</td>
+            <td>JavaScript</td>
+            <td>Nashik</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Priya</td>
+            <td>React</td>
+            <td>Nagpur</td>
+        </tr>
+    </table>
+</body>
+
+</html>
